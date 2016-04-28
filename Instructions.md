@@ -4,7 +4,7 @@
 
 1. Download a copy of the provided files (both the source code and the pom.xml  file)
 1. Navigate to the project directory using your terminal
-1. Run the command 'mvn test' --> This will ru n the test suite 
+1. Run the command 'mvn test' --> This will run the test suite 
 1. Run the command 'mvn site' --> This will instrument the code and produce code coverage results
 1. Navigate to the project directory on your file explorer
 1. Click on the 'target' folder
